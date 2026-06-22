@@ -1,0 +1,6 @@
+{
+  "name": "TechYuls",
+  "description": "Portal tecnológico profesional con tienda virtual de accesorios, licencias de software (Windows, Office, antivirus), servicios de optimización y cursos de capacitación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
